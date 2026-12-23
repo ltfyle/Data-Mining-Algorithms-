@@ -9,5 +9,10 @@ Most projects use NumPy, pandas, and Matplotlib, with other tools added where ne
 - **Parametric vs Nonparametric Density Estimation:** Assuming distribution + estimating parameters (eg. MLE) vs Defining a distribution through sampling data directly (KDE, Histogram)
 - **Conditional independence:** how assumptions about conditional independence simplify Bayes' theorem into Naive Bayes, and how BBNs use Markov blankets to make inference tractable
 
-## Projects  
+## Projects
+- [k-NN Classification](./KNN_Classification.ipynb)
+- [k-NN Regression](./KNN_Regression.ipynb)
+- [Naive Bayes Text Classifier](./Naive_Bayes_Text_Classifier.ipynb)
+- [Density Estimation (k-NN and Kernel)](./density_estimation.ipynb)
+- [k-Means Clustering](./k_means.ipynb)
  
